@@ -1,0 +1,12 @@
+Key findings from the Car Price Analysis:\n- Dataset shape: (206, 27)\n- Top correlated numeric features with price (by Pearson):\nprice         1.000000
+enginesize    0.874091
+curbweight    0.835365
+horsepower    0.808179
+carwidth      0.759347
+highwaympg    0.697143
+citympg       0.685121
+carlength     0.682805
+wheelbase     0.578030
+boreratio     0.553111\n\nModel performance:\n           model       r2        rmse
+LinearRegression 0.859337 3289.475297
+    RandomForest 0.929877 2322.563616\n\nNotes:\n- Enginesize and horsepower typically have strong positive correlation with price.\n- City/highway mpg tend to be negatively correlated with price.\n- Random Forest often outperforms linear regression on this dataset due to nonlinear relationships.\n
